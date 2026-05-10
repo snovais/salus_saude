@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeuApp</string>
+
+    <!-- Tela de Cadastro -->
+    <string name="titulo_cadastro">Criar Conta</string>
+    <string name="hint_email">Digite seu e-mail</string>
+    <string name="hint_senha">Digite sua senha</string>
+    <string name="btn_cadastrar">Cadastrar</string>
+    <string name="erro_campos_vazios">Preencha todos os campos!</string>
+
+    <!-- Tela de Formulário -->
+    <string name="titulo_formulario">Complete seu cadastro</string>
+    <string name="hint_nome">Nome completo</string>
+    <string name="hint_telefone">Telefone</string>
+    <string name="hint_cidade">Cidade</string>
+    <string name="btn_concluir">Concluir Inscrição</string>
+    <string name="msg_sucesso">Inscrição concluída! Bem-vindo, %1$s!</string>
+</resources>
